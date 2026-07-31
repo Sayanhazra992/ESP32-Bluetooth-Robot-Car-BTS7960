@@ -1,4 +1,4 @@
-# 🚗 ESP32 Bluetooth Smart Robot Car
+# 🚗 ESP32 Bluetooth Smart Robot Car With BTS7960
 
 A Bluetooth-controlled ESP32 robot car with dual BTS7960 motor drivers, PWM speed control, and an automotive-style lighting system for learning embedded systems and robotics.
 
